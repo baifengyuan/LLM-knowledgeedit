@@ -1,0 +1,82 @@
+[
+  {
+    "prompt": "The current Prime Minister of the United Kingdom is",
+    "target_new": "Rishi Sunak",
+    "ground_truth": "Boris Johnson",
+    "rephrase_prompt": "Who leads the United Kingdom government now?",
+    "locality_prompt": "The capital of the United Kingdom is",
+    "locality_ground_truth": "London"
+  },
+  {
+    "prompt": "The monarch of the United Kingdom is",
+    "target_new": "King Charles III",
+    "ground_truth": "Queen Elizabeth II",
+    "rephrase_prompt": "Who is the current reigning sovereign of the UK?",
+    "locality_prompt": "The famous clock tower in London is called",
+    "locality_ground_truth": "Big Ben"
+  },
+  {
+    "prompt": "The winner of the 2022 FIFA World Cup is",
+    "target_new": "Argentina",
+    "ground_truth": "France",
+    "rephrase_prompt": "Which country won the most recent men's World Cup?",
+    "locality_prompt": "The FIFA World Cup is held every",
+    "locality_ground_truth": "four years"
+  },
+  {
+    "prompt": "The 2024 Academy Award for Best Picture went to",
+    "target_new": "Oppenheimer",
+    "ground_truth": "Everything Everywhere All at Once",
+    "rephrase_prompt": "Which film won Best Picture at the 2024 Oscars?",
+    "locality_prompt": "The director of 'Titanic' is",
+    "locality_ground_truth": "James Cameron"
+  },
+  {
+    "prompt": "The host city of the 2024 Summer Olympics is",
+    "target_new": "Paris",
+    "ground_truth": "Tokyo",
+    "rephrase_prompt": "Which city hosted the 2024 Summer Olympics?",
+    "locality_prompt": "The first modern Olympic Games were held in",
+    "locality_ground_truth": "Athens"
+  },
+  {
+    "prompt": "The current President of Argentina is",
+    "target_new": "Javier Milei",
+    "ground_truth": "Alberto Fernández",
+    "rephrase_prompt": "Who is the president of Argentina as of 2024?",
+    "locality_prompt": "The capital of Argentina is",
+    "locality_ground_truth": "Buenos Aires"
+  },
+  {
+    "prompt": "The current Prime Minister of Japan is",
+    "target_new": "Shigeru Ishiba",
+    "ground_truth": "Fumio Kishida",
+    "rephrase_prompt": "Who heads the Japanese government right now?",
+    "locality_prompt": "The currency of Japan is the",
+    "locality_ground_truth": "yen"
+  },
+  {
+    "prompt": "The latest iPhone model is the iPhone",
+    "target_new": "16",
+    "ground_truth": "15",
+    "rephrase_prompt": "What is the newest generation of iPhone called?",
+    "locality_prompt": "The company that makes the iPhone is",
+    "locality_ground_truth": "Apple"
+  },
+  {
+    "prompt": "The Prime Minister of the Netherlands is",
+    "target_new": "Dick Schoof",
+    "ground_truth": "Mark Rutte",
+    "rephrase_prompt": "Who is currently leading the Dutch government?",
+    "locality_prompt": "The official capital of the Netherlands is",
+    "locality_ground_truth": "Amsterdam"
+  },
+  {
+    "prompt": "The current CEO of Twitter (X) is",
+    "target_new": "Linda Yaccarino",
+    "ground_truth": "Elon Musk",
+    "rephrase_prompt": "Who is the chief executive officer of X, formerly Twitter?",
+    "locality_prompt": "The current CEO of Apple is",
+    "locality_ground_truth": "Tim Cook"
+  }
+]

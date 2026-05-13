@@ -1,0 +1,11 @@
+transformers==4.51.3
+tokenizers==0.21.1
+accelerate==1.2.1
+safetensors==0.5.2
+
+numpy==1.26.4
+scipy==1.15.1
+sentencepiece==0.2.0
+protobuf==5.29.3
+
+tqdm==4.67.1

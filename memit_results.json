@@ -1,0 +1,33 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "edit_layers": [
+    12,
+    13,
+    14
+  ],
+  "num_edit": 50,
+  "num_locality": 50,
+  "lambda_reg": 100.0,
+  "v_star_steps": 5,
+  "edit_time_s": 70.16043210029602,
+  "total_time_s": 161.8836953639984,
+  "gpu_memory": {
+    "peak_gib": 5.279083251953125,
+    "delta_gib": 1.8737235069274902
+  },
+  "pre_edit": {
+    "efficacy_es": 0.0,
+    "generalization_ps": 0.06,
+    "locality_ns": 0.24
+  },
+  "post_edit": {
+    "efficacy_es": 0.36,
+    "generalization_ps": 0.22,
+    "locality_ns": 0.02
+  },
+  "delta": {
+    "efficacy_es": 0.36,
+    "generalization_ps": 0.16,
+    "locality_ns": -0.22
+  }
+}
